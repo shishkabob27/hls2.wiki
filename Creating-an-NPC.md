@@ -4,6 +4,7 @@ to make an npc, make a class and derive it from the NPC class.
 You must override Spawn() on an NPC to set its model and other NPC settings, not doing this defaults them to their values in NPC.cs
 
 You must classify an NPC to have them have relationships with other npcs, to do this override the Classify function like so:
+
 	public virtual int Classify()
 	{
 		return (int)HLCombat.Class.BLAHBLAHBLAH-SET-CLASS-HERE;
