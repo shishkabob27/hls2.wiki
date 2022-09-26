@@ -22,7 +22,7 @@ You can make NPCs walk by Setting their Steer.Target to a position (Vector3), th
 you can make NPCs turn around by setting either of these 
 	public Rotation targetRotation;
 
-	public Nullable<Rotation> targetRotationOVERRIDE; -- used in scripted sequences
+	public Nullable<Rotation> targetRotationOVERRIDE; // used in scripted sequences
 
 You can have NPCs do things when the player USES them by overriding OnUse( Entity user )
 
