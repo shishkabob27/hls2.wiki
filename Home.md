@@ -1,1 +1,1 @@
-Welcome to the hls2 wiki!
+Welcome to the Half-Life: Source 2 wiki!
