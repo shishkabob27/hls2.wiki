@@ -1,4 +1,4 @@
-Using s&box’s addons, custom campaigns and gamemodes.
+Using s&box’s addons, custom campaigns and gamemodes can be created for Half-Life: Source 2.
 
 # Game Info
 Game info is located in code/GameInfo.cs
