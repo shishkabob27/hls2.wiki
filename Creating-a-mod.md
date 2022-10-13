@@ -1,10 +1,7 @@
 Using s&box’s addons, custom campaigns and gamemodes.
 
 HL:S2’s default GameInfo:
-`public class GameInfo
-{
-
-}`
+`todo`
 
 # Game Info
 Game info is located in code/GameInfo.cs
